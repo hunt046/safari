@@ -1,0 +1,1 @@
+Upload all files to the same HTTPS web hosting folder. Open index.html via its HTTPS URL. iPhone Safari: Share > Add to Home Screen. Android Chrome: menu > Install app / Add to Home screen. Offline after first successful cache. Data is stored in browser localStorage, not synced across devices; export backups regularly. No login or server database. Test before real use.
